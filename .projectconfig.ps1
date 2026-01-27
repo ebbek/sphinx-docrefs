@@ -16,6 +16,9 @@ if ( $Env:USERNAME -eq "ebkr" || $Env:USERNAME -eq "ebbek" )
    # config_override_var PYLINTRC (Join-Path -Path ".." -ChildPath ".pylintrc.toml")
    # config_override_var PYLINTRC (Join-Path -Path ".." -ChildPath "pylintrc.toml")
 
+   # This alias relies on the .html file association being configured properly
+   Set-Alias -Name Show-Doc -Value (Join-Path -Path $Env:PROJECT_ROOT -ChildPath "doc" -AdditionalChildPath "_build","html","index.html")
+
    # We have some additional requirements
    $Env:PROJECT_REQUIREMENTS_TXT = Join-Path -Path $Env:PROJECT_ROOT -ChildPath ".." -AdditionalChildPath "requirements.txt"
 

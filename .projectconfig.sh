@@ -16,6 +16,8 @@ then
    # config_override_var PYLINTRC ../.pylintrc.toml
    # config_override_var PYLINTRC ../pylintrc.toml
 
+   alias show-doc='$BROWSER $PROJECT_ROOT/doc/_build/html/index.html'
+
    # We have some additional requirements
    export PROJECT_REQUIREMENTS_TXT=$PROJECT_ROOT/../requirements.txt
 
