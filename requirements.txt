@@ -1,0 +1,6 @@
+sphinx >= 9.1.0
+pydata-sphinx-theme >= 0.16.1
+myst-parser >= 5.0.0
+breathe >= 4.36.0
+-r ${PIP_REQ_DIR}/requirements.txt
+

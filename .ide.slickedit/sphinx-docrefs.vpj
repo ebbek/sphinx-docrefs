@@ -1,0 +1,168 @@
+<!DOCTYPE Project SYSTEM "http://www.slickedit.com/dtd/vse/10.0/vpj.dtd">
+<Project
+   Version="10.0"
+   VendorName="SlickEdit"
+   TemplateName="Python - Empty Project"
+   Customized="1"
+   WorkingDir="../">
+   <Files>
+      <Folder
+         Name="doc"
+         AutoCustom="1"
+         GUID="{E328A5C6-6DE7-429B-A89E-681BEBAE3287}">
+         <F N="../doc/conf.py"/>
+         <F N="../doc/Doxyfile"/>
+         <F N="../doc/index.rst"/>
+         <F N="../doc/introduction.rst"/>
+         <F N="../doc/make.bat"/>
+         <F N="../doc/Makefile"/>
+      </Folder>
+      <Folder
+         Name="src"
+         AutoCustom="1"
+         GUID="{4B3556B7-95AC-4AE2-8AEC-190B7EA65D5E}">
+         <F N="../src/py.typed"/>
+      </Folder>
+      <F N="../.gitignore"/>
+      <F N="../.projectconfig.ps1"/>
+      <F N="../.projectconfig.sh"/>
+      <F N="../LICENSE"/>
+      <F N="../pyproject.toml"/>
+      <F N="../README.md"/>
+      <F N="../requirements.txt"/>
+   </Files>
+   <Config
+      Name="Debug"
+      DebugCallbackName="pydbgp"
+      Type="python"
+      OutputFile=""
+      AppType="python"
+      CompilerConfigName="">
+      <Menu>
+         <Target
+            Name="Execute"
+            MenuCaption="E&amp;xecute"
+            Dialog="_python_options_form Run"
+            CaptureOutputWith="ProcessBuffer"
+            SaveOption="SaveWorkspaceFiles"
+            RunFromDir="%rw"
+            Deletable="0"
+            ClearProcessBuffer="1">
+            <Exec CmdLine='"%(SLICKEDIT_PYTHON_EXE)" %(SLICKEDIT_PYTHON_EXECUTE_ARGS) "%f" %~other'/>
+         </Target>
+         <Target
+            Name="Debug"
+            MenuCaption="&amp;Debug"
+            Dialog="_python_options_form Debug"
+            CaptureOutputWith="ProcessBuffer"
+            SaveOption="SaveAll"
+            RunFromDir="%rw"
+            Deletable="0"
+            ClearProcessBuffer="1">
+            <Exec
+               CmdLine="python_debug"
+               Type="Slick-C"/>
+         </Target>
+         <Target
+            Name="Python Options"
+            MenuCaption="Python &amp;Options"
+            ShowOnMenu="HideIfNoCmdLine"
+            Deletable="0">
+            <Exec
+               CmdLine="pythonoptions"
+               Type="Slick-C"/>
+         </Target>
+         <Target
+            Name="PyLint Current File"
+            MenuCaption="PyLint Current File"
+            RunFromDir="%rw"
+            CaptureOutputWith="ProcessBuffer"
+            SaveOption="SaveCurrent"
+            ClearProcessBuffer="1">
+            <Exec CmdLine="pylint %f"/>
+         </Target>
+         <Target
+            Name="PyLint All Files"
+            MenuCaption="PyLint All Files"
+            RunFromDir="%rw"
+            CaptureOutputWith="ProcessBuffer"
+            SaveOption="SaveWorkspaceFiles"
+            ClearProcessBuffer="1">
+            <Exec CmdLine="pylint %{*.py}"/>
+         </Target>
+         <Target
+            Name="Ruff Current File"
+            MenuCaption="Ruff Current File"
+            RunFromDir="%rw"
+            CaptureOutputWith="ProcessBuffer"
+            SaveOption="SaveCurrent"
+            ClearProcessBuffer="1">
+            <Exec CmdLine="ruff check %f"/>
+         </Target>
+         <Target
+            Name="Ruff All Files"
+            MenuCaption="Ruff All Files"
+            RunFromDir="%rw"
+            CaptureOutputWith="ProcessBuffer"
+            SaveOption="SaveWorkspaceFiles"
+            ClearProcessBuffer="1">
+            <Exec CmdLine="ruff check ."/>
+         </Target>
+         <Target
+            Name="Ruff Fix File"
+            MenuCaption="Ruff Fix File"
+            RunFromDir="%rw"
+            CaptureOutputWith="ProcessBuffer"
+            SaveOption="SaveCurrent"
+            ClearProcessBuffer="1">
+            <Exec CmdLine="ruff check --fix %f"/>
+         </Target>
+         <Target
+            Name="Test"
+            MenuCaption="Test"
+            RunFromDir="%rw"
+            CaptureOutputWith="ProcessBuffer"
+            SaveOption="SaveWorkspaceFiles"
+            ClearProcessBuffer="1">
+            <Exec CmdLine="python -m tests/%{test*.py}"/>
+         </Target>
+         <Target
+            Name="AutoPEP8"
+            MenuCaption="AutoPEP8"
+            RunFromDir="%rw"
+            CaptureOutputWith="ProcessBuffer"
+            SaveOption="SaveWorkspaceFiles">
+            <Exec CmdLine="autopep8 -d %{*.py}"/>
+         </Target>
+         <Target
+            Name="Pyright All Files"
+            MenuCaption="Pyright All Files"
+            RunFromDir="%rw\tbdtools"
+            CaptureOutputWith="ProcessBuffer"
+            SaveOption="SaveAll">
+            <Exec CmdLine="pyright ."/>
+         </Target>
+      </Menu>
+      <List Name="Python Options">
+         <Item
+            Name="DefaultFile"
+            Value=""/>
+      </List>
+      <List Name="pydbgp Options">
+         <Item
+            Name="ServerHost"
+            Value="127.0.0.1"/>
+         <Item
+            Name="ServerPort"
+            Value="0"/>
+         <Item
+            Name="ListenInBackground"
+            Value="1"/>
+         <Item
+            Name="show_hidden"
+            Value="0"/>
+      </List>
+   </Config>
+   <List Name="RTE">
+   </List>
+</Project>

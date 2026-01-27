@@ -1,22 +1,23 @@
 #! /usr/bin/env bash
 # Project configuration file
-export PROJECT_NAME="Sphinx Projects: Sphinx-Docrefs"
+export PROJECT_NAME="Sphinx: docrefs"
 export PROJECT_ROOT=$PWD
 
-pushd ..
-Set-Venv
-popd
+if [ $USER == "ebbek" ] || [ $USER == "ebkr" ]
+then
+   # Enable project specific configurations if there are any
 
-alias showdoc='browser $PROJECT_ROOT/docs/_build/html/index.html'
+   # Point to git config. Uncomment and configure as needed
+   # config_override_var GIT_CONFIG_GLOBAL $PROJECT_ROOT/../gitconfig
 
-# Enable project specific configurations if there are any
+   # Point to pylint config - only one of these should be there. Uncomment as needed
+   # config_override_var PYLINTRC ../.pylintrc
+   # config_override_var PYLINTRC ../pylintrc
+   # config_override_var PYLINTRC ../.pylintrc.toml
+   # config_override_var PYLINTRC ../pylintrc.toml
 
-# Point to git config. Uncomment and configure as needed
-# config_override_var GIT_CONFIG_GLOBAL ../gitconfig
+   # We have some additional requirements
+   export PROJECT_REQUIREMENTS_TXT=$PROJECT_ROOT/../requirements.txt
 
-# Point to pylint config - only one of these should be there. Uncomment as needed
-# config_override_var PYLINTRC ../.pylintrc
-# config_override_var PYLINTRC ../pylintrc
-# config_override_var PYLINTRC ../.pylintrc.toml
-# config_override_var PYLINTRC ../pylintrc.toml
-
+   set-venv -s $PROJECT_ROOT/..
+fi

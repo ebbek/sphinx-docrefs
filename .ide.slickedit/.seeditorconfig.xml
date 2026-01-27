@@ -1,0 +1,5 @@
+<options>
+	<language n="language.py">
+		<beautifier_default_profile v="PEP8"/>
+	</language>
+</options>
