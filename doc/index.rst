@@ -6,4 +6,4 @@ sphinx-docrefs Documentation Contents
    :maxdepth: 2
    :caption: Contents:
 
-   README
+   introduction

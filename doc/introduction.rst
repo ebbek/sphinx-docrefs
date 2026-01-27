@@ -1,8 +1,43 @@
-#########################
-README for sphinx-docrefs
-#########################
+############
+Introduction
+############
 
 A Sphinx extension for documentation item traceability.
+
+Where it comes from
+===================
+
+This project is inspired by:
+
+-  `Open Fast Trace (OFT) <https://github.com/itsallcode/openfasttrace>`_:
+
+   -  Adding a revision number to a documentation item identifier (doc-item-id) such that it can be detected
+      whether a chain of doc-items is valid or not.
+   -  A doc-item may state what kind of doc-item(s) it needs to be referenced from.
+   -  Get a report of errors found in the chains of doc-items.
+
+-  `Sphinx-Graph <https://github.com/danieleades/sphinx-graph>`_:
+
+   -  The simplicity of use.
+   -  The ability to create a cross-reference table.
+   -  And I will admit to having taken a good long look at Daniel's code (You should too. It's
+      beautiful.)
+
+Terms and abbreviations
+=============================
+
++--------------------+----------------------------------------------------------------------------+
+| Term               | Meaning                                                                    |
++====================+============================================================================+
+| Documentation item | This is a part of the documentation that it shall be possible to refer to  |
+|                    | from other parts of the documentation.                                     |
++--------------------+----------------------------------------------------------------------------+
+
++--------------------+----------------------------------------------------------------------------+
+| Abbreviation       | Meaning                                                                    |
++====================+============================================================================+
+|                    |                                                                            |
++--------------------+----------------------------------------------------------------------------+
 
 Overview
 ========
