@@ -3,7 +3,7 @@
 export PROJECT_NAME="Sphinx: docrefs"
 export PROJECT_ROOT=$PWD
 
-if [ $USER == "ebbek" ] || [ $USER == "ebkr" ]
+if [ $USER == "ebbek" ] || [ $USER == "ebkr" ] || [ $USER == "ebbe" ]
 then
    # Enable project specific configurations if there are any
 

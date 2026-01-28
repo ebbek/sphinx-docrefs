@@ -3,7 +3,7 @@
 $Env:PROJECT_NAME = "Sphinx: docrefs"
 $Env:PROJECT_ROOT = $PWD
 
-if ( $Env:USERNAME -eq "ebkr" || $Env:USERNAME -eq "ebbek" )
+if ( $Env:USERNAME -eq "ebkr" || $Env:USERNAME -eq "ebbek" || $Env:USERNAME -eq "ebbe" )
 {
    # Enable project specific configurations if there are any
 
